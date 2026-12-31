@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cliv — Politique de confidentialité / Privacy Policy</title>
+  <style>
+    :root { --bg:#0B1320; --card:#132033; --border:#253B57; --text:#F0F6FC; --muted:#9FB5CC; --accent:#F97316; --cyan:#22D3EE; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+    .nav { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
+    .nav a { padding:7px 14px; border-radius:999px; border:1px solid var(--border); color:var(--cyan); text-decoration:none; font-size:13px; font-weight:600; }
+    h1 { font-size:28px; margin:0 0 6px; color:var(--cyan); }
+    h2 { font-size:18px; margin:26px 0 8px; color:var(--text); }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; margin-bottom:24px; }
+    ul { padding-left:20px; }
+    li { margin-bottom:8px; color:#DCE7F2; }
+    p { color:#DCE7F2; margin:0 0 12px; }
+    a { color:var(--cyan); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav">
+      <a href="#fr">Français</a>
+      <a href="#en">English</a>
+      <a href="support.html">Support</a>
+      <a href="../index.html">← Accueil / Home</a>
+    </div>
+
+    <section id="fr" class="card">
+      <h1>Politique de confidentialité — Cliv</h1>
+      <p class="meta">Éditeur : Nicolas Lavergne (DYNEOZ LLC) · Bundle ID : <code>com.dyneoz.cliv</code> · Dernière mise à jour : décembre 2026</p>
+      <p>Votre vie privée est une priorité absolue. <strong>Cliv</strong> fonctionne sans compte utilisateur ni serveur propre à l'éditeur.</p>
+      <h2>1. Sauvegarde locale et Apple iCloud</h2>
+      <ul>
+        <li>Votre progression, vos réglages et votre record infini sont stockés localement via <code>UserDefaults</code>.</li>
+        <li>Si iCloud est activé sur votre appareil, ces données sont synchronisées de manière privée via <strong>Apple iCloud Key-Value Store</strong> (<code>NSUbiquitousKeyValueStore</code>). L'éditeur n'y a jamais accès.</li>
+      </ul>
+      <h2>2. Achats intégrés (StoreKit 2)</h2>
+      <ul>
+        <li>Tous les achats intégrés sont traités exclusivement par <strong>Apple StoreKit 2</strong>. Aucune donnée bancaire n'est collectée ni stockée par l'éditeur.</li>
+      </ul>
+      <h2>3. Analytique anonyme (TelemetryDeck)</h2>
+      <ul>
+        <li>Cliv utilise <strong>TelemetryDeck</strong> (hébergé dans l'Union européenne) pour mesurer de manière strictement anonymisée les jalons de progression et l'équilibre des niveaux.</li>
+        <li>Aucun nom, email, identifiant publicitaire (IDFA), cookie ou suivi inter-applications n'est collecté.</li>
+        <li>Vous pouvez désactiver ces statistiques à tout moment dans <strong>Réglages → Analytique anonyme</strong>.</li>
+      </ul>
+      <h2>4. Notifications locales</h2>
+      <ul>
+        <li>Les rappels optionnels sont planifiés localement sur votre appareil (<code>UNUserNotificationCenter</code>) sans serveur push externe.</li>
+      </ul>
+      <h2>5. Publicités et suivi</h2>
+      <ul>
+        <li>La version 1.0 de Cliv n'affiche aucune publicité tierce et n'effectue aucun suivi inter-applications.</li>
+      </ul>
+      <h2>6. Contact</h2>
+      <p>Pour toute question relative à vos données : <a href="mailto:nicolas@lavergne.pro">nicolas@lavergne.pro</a></p>
+    </section>
+
+    <section id="en" class="card">
+      <h1>Privacy Policy — Cliv</h1>
+      <p class="meta">Publisher: Nicolas Lavergne (DYNEOZ LLC) · Bundle ID: <code>com.dyneoz.cliv</code> · Last updated: December 2026</p>
+      <p>Your privacy comes first. <strong>Cliv</strong> works without any account, login, or developer-operated backend.</p>
+      <h2>1. Local Storage &amp; Apple iCloud</h2>
+      <ul>
+        <li>Your progress, preferences, and records are saved locally via <code>UserDefaults</code>.</li>
+        <li>If iCloud is enabled, your progress syncs privately across your Apple devices via <strong>Apple iCloud Key-Value Store</strong>. We never access this data.</li>
+      </ul>
+      <h2>2. In-App Purchases (StoreKit 2)</h2>
+      <ul>
+        <li>All purchases are handled exclusively by <strong>Apple StoreKit 2</strong>. We never see or store payment details.</li>
+      </ul>
+      <h2>3. Anonymous Analytics (TelemetryDeck)</h2>
+      <ul>
+        <li>Cliv uses EU-hosted <strong>TelemetryDeck</strong> to collect strictly anonymized gameplay milestones (no PII, no IDFA, no cross-app tracking).</li>
+        <li>You can opt out anytime inside <strong>Settings → Anonymous analytics</strong>.</li>
+      </ul>
+      <h2>4. Local Notifications</h2>
+      <ul>
+        <li>Optional daily reminders are scheduled strictly on-device via <code>UNUserNotificationCenter</code>.</li>
+      </ul>
+      <h2>5. Ads &amp; Tracking</h2>
+      <ul>
+        <li>Version 1.0 displays zero third-party ads and performs zero cross-app tracking.</li>
+      </ul>
+      <h2>6. Contact</h2>
+      <p>Questions? Email <a href="mailto:nicolas@lavergne.pro">nicolas@lavergne.pro</a></p>
+    </section>
+  </main>
+</body>
+</html>
